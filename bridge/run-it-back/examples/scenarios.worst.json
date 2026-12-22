@@ -1,0 +1,116 @@
+[
+ {
+  "schema": "cstl.run_it_back.scenario/1",
+  "source": "cs2-demo-example",
+  "map": "de_dust2",
+  "round": 11,
+  "victim": "E-Hoppz",
+  "killer": "enemy_rifle",
+  "weapon": "ak47",
+  "headshot": true,
+  "victim_pos": [
+   500,
+   300,
+   64
+  ],
+  "victim_ang": [
+   0,
+   45,
+   0
+  ],
+  "killer_pos": [
+   900,
+   700,
+   64
+  ],
+  "killer_ang": [
+   0,
+   -135,
+   0
+  ],
+  "victim_hp": 72,
+  "killer_hp": 88,
+  "clock_s": 41,
+  "tick": 66000,
+  "win_target": 5,
+  "wins": 0,
+  "losses": 0,
+  "id": "0abfd9767ebc586c"
+ },
+ {
+  "schema": "cstl.run_it_back.scenario/1",
+  "source": "cs2-demo-example",
+  "map": "de_dust2",
+  "round": 7,
+  "victim": "E-Hoppz",
+  "killer": "enemy_awp",
+  "weapon": "awp",
+  "headshot": false,
+  "victim_pos": [
+   1200,
+   -800,
+   64
+  ],
+  "victim_ang": [
+   0,
+   90,
+   0
+  ],
+  "killer_pos": [
+   -400,
+   2100,
+   128
+  ],
+  "killer_ang": [
+   0,
+   -90,
+   0
+  ],
+  "victim_hp": 100,
+  "killer_hp": 100,
+  "clock_s": 83,
+  "tick": 42000,
+  "win_target": 5,
+  "wins": 0,
+  "losses": 0,
+  "id": "a9c28af108098479"
+ },
+ {
+  "schema": "cstl.run_it_back.scenario/1",
+  "source": "cs2-demo-example",
+  "map": "de_dust2",
+  "round": 14,
+  "victim": "E-Hoppz",
+  "killer": "enemy_rifle",
+  "weapon": "m4a1",
+  "headshot": false,
+  "victim_pos": [
+   -1000,
+   500,
+   64
+  ],
+  "victim_ang": [
+   0,
+   180,
+   0
+  ],
+  "killer_pos": [
+   -600,
+   900,
+   64
+  ],
+  "killer_ang": [
+   0,
+   0,
+   0
+  ],
+  "victim_hp": 100,
+  "killer_hp": 12,
+  "clock_s": 19,
+  "tick": 81000,
+  "win_target": 5,
+  "wins": 0,
+  "losses": 0,
+  "id": "fb0b3ff6e7d594a1"
+ }
+]

@@ -1,0 +1,91 @@
+{
+ "_label": "EXAMPLE FIXTURE - GSI-shaped payloads, NOT captured from a live CS2 session",
+ "payloads": [
+  {
+   "provider": {
+    "name": "Counter-Strike 2",
+    "appid": 730
+   },
+   "map": {
+    "name": "de_dust2",
+    "phase": "live",
+    "team_ct": {
+     "score": 5
+    },
+    "team_t": {
+     "score": 4
+    }
+   },
+   "round": {
+    "phase": "live"
+   },
+   "player": {
+    "state": {
+     "health": 100,
+     "armor": 100,
+     "money": 2700
+    },
+    "weapons": {
+     "weapon_0": {
+      "name": "weapon_ak47",
+      "state": "active"
+     }
+    }
+   }
+  },
+  {
+   "provider": {
+    "name": "Counter-Strike 2",
+    "appid": 730
+   },
+   "map": {
+    "name": "de_dust2",
+    "phase": "live",
+    "team_ct": {
+     "score": 5
+    },
+    "team_t": {
+     "score": 4
+    }
+   },
+   "round": {
+    "phase": "live"
+   },
+   "player": {
+    "state": {
+     "health": 0,
+     "armor": 0,
+     "money": 2700
+    }
+   }
+  },
+  {
+   "map": {
+    "name": "de_dust2; quit",
+    "phase": "live"
+   },
+   "player": {
+    "state": {
+     "health": "dead"
+    }
+   }
+  },
+  {
+   "provider": {
+    "appid": 999
+   },
+   "map": {
+    "name": "de_mirage",
+    "phase": "live"
+   },
+   "round": {
+    "phase": "live"
+   },
+   "player": {
+    "state": {
+     "health": 55
+    }
+   }
+  }
+ ]
+}

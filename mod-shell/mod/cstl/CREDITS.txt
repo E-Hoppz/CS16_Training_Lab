@@ -1,0 +1,21 @@
+CSTL credits
+
+CSTL is made by FrogHouse Records (Elisha Caez Martinez).
+froghouserecords.com/cstl
+
+Built on:
+- AMX Mod X, by the AMX Mod X team. Licensed under the GNU GPL.
+  CSTL plugins are GPL with source included, as AMX Mod X requires.
+- Metamod, by the Metamod team. Licensed under the GNU GPL.
+[Exact bundled versions, hashes, and license texts recorded here at
+packaging time from the audit. Do not ship this bracket.]
+
+Community plugin authors, if any ship in a given release, are credited
+here by name with their plugin and license, from the origin audit.
+
+Counter-Strike, Half-Life, and GoldSrc are property of Valve Corporation.
+CSTL is a fan-made mod, not made by, endorsed by, or affiliated with
+Valve. No Valve files are included in this package; CSTL runs on the
+player's own Counter-Strike 1.6 installation. Menu artwork inside this
+mod is homage art with Valve copyright credit; all rights in Valve's
+properties remain Valve's.

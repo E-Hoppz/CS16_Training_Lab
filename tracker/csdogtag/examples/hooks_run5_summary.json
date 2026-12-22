@@ -1,0 +1,74 @@
+{
+  "bad_lines": 0,
+  "bot_roam_verdicts": {
+    "idle_or_holding": 3,
+    "roaming": 92
+  },
+  "by_type": {
+    "bomb_drop": 1,
+    "bomb_planted": 2,
+    "bot_roam": 95,
+    "kill": 12,
+    "objective_text": 5,
+    "player_summary": 52,
+    "position": 1148,
+    "round_end": 3,
+    "round_live": 3,
+    "round_start": 3,
+    "round_winner": 2
+  },
+  "human_flush_summary": {
+    "accurate_shots": 0,
+    "assists": 0,
+    "damage": 0,
+    "deaths": 0,
+    "headshots": 0,
+    "hits": 0,
+    "kills": 0,
+    "press_attack": 6,
+    "press_duck": 1,
+    "press_jump": 2,
+    "rounds": 2,
+    "rounds_won": 2,
+    "shots": 79,
+    "util_dmg": 0,
+    "util_throws": 0
+  },
+  "human_tested": false,
+  "map": "de_dust2",
+  "position_samples": {
+    "bots": 1011,
+    "human": 137
+  },
+  "position_zones": {
+    "a_long": 5,
+    "a_short_catwalk": 10,
+    "a_site": 63,
+    "b_site": 42,
+    "b_tunnels": 87,
+    "ct_mid": 191,
+    "mid": 23,
+    "t_spawn": 212,
+    "unknown": 515
+  },
+  "private_by_default": true,
+  "provenance": "CSTL hooks run 5, Dec 21 2026, automated Dust2 verification on a local listen server (1 human, 9 bots).",
+  "session_line": {
+    "accurate_shots": 0,
+    "adr": 0.0,
+    "assists": 0,
+    "damage": 0,
+    "deaths": 0,
+    "dur_s": 139.4,
+    "headshots": 0,
+    "kills": 0,
+    "map": "de_dust2",
+    "mode": "match",
+    "rounds": 2,
+    "rounds_won": 2,
+    "shots": 79,
+    "util_dmg": 0,
+    "util_throws": 0
+  },
+  "total_lines": 1326
+}

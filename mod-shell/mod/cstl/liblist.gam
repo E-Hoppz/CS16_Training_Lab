@@ -1,0 +1,21 @@
+// CSTL mod descriptor. FrogHouse Records.
+// Free training mod. Requires the player's own Counter-Strike 1.6 install.
+// CSTL is a fan-made mod. It is not made by, endorsed by, or affiliated
+// with Valve. Counter-Strike and Half-Life are trademarks of Valve
+// Corporation. See LICENSE.txt and README.txt in this folder.
+game "CSTL"
+developer "FrogHouse Records"
+developer_url "https://froghouserecords.com/cstl"
+manual "https://froghouserecords.com/cstl"
+icon "cstl"
+type "multiplayer_only"
+fallback_dir "cstrike"
+fallback_maps "1"
+gamedll "addons/metamod/dlls/metamod.dll"
+// Linux build is a later decision, not shipped in the Windows package:
+// gamedll_linux "addons/metamod/dlls/metamod.so"
+cldll "0"
+secure "0"
+svonly "0"
+nomodels "0"
+nohimodels "0"

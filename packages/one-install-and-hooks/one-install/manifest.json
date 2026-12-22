@@ -1,0 +1,218 @@
+{
+  "bundle": {
+    "channel": "beta",
+    "name": "CSTL",
+    "requires": [
+      "Counter-Strike 1.6 installed from Steam (player supplied)",
+      "Windows for the mod installer draft",
+      "Python 3.10+ stdlib only for bridge companion and tracker"
+    ],
+    "summary": "Free fan-made training mod for Counter-Strike 1.6 plus CS2 bridge companion and local CSDOGTAG tracker. Not made by, endorsed by, or affiliated with Valve. Ships no Valve files; the player supplies Counter-Strike 1.6.",
+    "version": "0.1.0",
+    "versioning": "Bundle semver. Each component carries its own version; a bundle release pins exact component versions below. Any component change bumps its version and the bundle patch. No silent re-uploads: every fix is a new bundle version with changelog."
+  },
+  "components": [
+    {
+      "destination": "Half-Life/cstl/ (beside cstrike, never inside it)",
+      "gates": [
+        "Gate 1 copy beside cstrike on Sam PC and launch hl.exe -game cstl",
+        "Gate 2 origin audit complete for every shipped file"
+      ],
+      "id": "mod-shell",
+      "included": true,
+      "kind": "mod",
+      "license": "GPL-2.0-or-later plus Valve SDK linking exception plus brand carve-out (draft, cstl-mod-shell-dec21/03-LICENSE-draft.md)",
+      "origin": "FrogHouse original skeleton; homage menu art in-mod only with Valve credit; capsule/store art original only",
+      "proof": {
+        "automated": "validate_package.py offline checks",
+        "compiled": false,
+        "human": false
+      },
+      "required": true,
+      "source_path": "mod-shell/mod/cstl",
+      "status": "offline-skeleton",
+      "version": "0.1.0"
+    },
+    {
+      "config_path": "packages/one-install-and-hooks/amxx-packets/cstl-hooks-stats/configs/cstl_hooks.cfg",
+      "destination": "Half-Life/cstl/addons/amxmodx/{plugins,scripting,configs}/",
+      "gates": [
+        "Human .hookspos zone walk",
+        "Recompile after GPL header added to packet source",
+        "Elisha approval before any public submission"
+      ],
+      "id": "amxx-cstl-hooks",
+      "included": true,
+      "kind": "amxx-plugin",
+      "license": "GPL-2.0-or-later (AMXX plugins are GPL; source ships with the .amxx)",
+      "origin": "FrogHouse original code, no Valve assets, telemetry only",
+      "owner_gate": "Test commands owner-gated: bots denied first, then cstl_owner_steamid if set, else ADMIN_KICK or loopback host; server console allowed. Observes only: no client commands, no damage changes, no teleports.",
+      "proof": {
+        "automated": "Dec 21 run 5: 1326 JSONL lines, 0 bad; tracker import inserted 1",
+        "compiled": true,
+        "human": false
+      },
+      "required": true,
+      "source_path": "packages/one-install-and-hooks/amxx-packets/cstl-hooks-stats/scripting/cstl_hooks.sma",
+      "status": "compiled-automated-verified",
+      "version": "0.1.1"
+    },
+    {
+      "destination": "Half-Life/cstl/addons/amxmodx/{plugins,scripting}/",
+      "gates": [
+        "Human mode-feel test",
+        "GPL header check before packaging",
+        "Elisha approval before any public submission"
+      ],
+      "id": "amxx-cstl-gamemodes",
+      "included": false,
+      "kind": "amxx-plugin",
+      "license": "GPL-2.0-or-later (source ships with the .amxx)",
+      "origin": "FrogHouse original code; Dust2 peek anchors approximate from map knowledge, bot placement off by default",
+      "owner_gate": "Mode start/stop owner-gated (ADMIN_KICK or loopback host); bots never control modes.",
+      "proof": {
+        "automated": "Dec 21 gamemodes 0.2 all 8 modes automated",
+        "compiled": true,
+        "human": false
+      },
+      "required": false,
+      "source_path": "cstl-gamemodes-dec20/src/cstl_gamemodes.sma",
+      "status": "automated-verified-source-not-in-clean-slice",
+      "version": "0.2.0"
+    },
+    {
+      "destination": "Half-Life/cstl/addons/amxmodx/{plugins,scripting}/",
+      "gates": [
+        "Depends on cstl_core include whose source is not in this repo slice; recover and audit it before bundling",
+        "Prefire route load path still owed",
+        "Human solo test"
+      ],
+      "id": "amxx-froghouse-prefire",
+      "included": false,
+      "kind": "amxx-plugin",
+      "license": "GPL-2.0-or-later (source ships with the .amxx)",
+      "origin": "FrogHouse original; precaches stock model/sound paths at runtime from the player install, ships none of them",
+      "owner_gate": "Batch 1 owner gate on save/clear and dangerous commands; others and bots default deny.",
+      "proof": {
+        "automated": "Batch 1 compile on Sam PC",
+        "compiled": true,
+        "human": false
+      },
+      "required": false,
+      "source_path": "cstl-batch2-dec20/src/froghouse_prefire.sma",
+      "status": "blocked-not-in-bundle",
+      "version": "2.1.0"
+    },
+    {
+      "destination": "CSTL/companion/run-it-back/ (outside the game folder; localhost only)",
+      "gates": [
+        "One real CS2 Dust2 session with listener on",
+        "One real .dem to verify demoparser2 column mapping"
+      ],
+      "id": "bridge-companion",
+      "included": true,
+      "kind": "companion",
+      "license": "MIT",
+      "origin": "FrogHouse original; CS2 GSI is Valve-open, demo parsing offline via open-source demoparser2 when present",
+      "owner_gate": "GSI listener binds 127.0.0.1 only, schema-validated, 64 KiB cap, optional CSTL_GSI_TOKEN. No injection, no memory reads, no hidden info.",
+      "proof": {
+        "automated": "22 unittest tests Dec 21 on labelled example fixtures",
+        "compiled": false,
+        "human": false
+      },
+      "required": false,
+      "source_path": "bridge/run-it-back",
+      "status": "automated-verified-example-data",
+      "version": "0.2.0"
+    },
+    {
+      "destination": "CSTL/companion/csdogtag-tracker/ (local only until deployed with approval)",
+      "gates": [
+        "Deployment decision and hosting approval",
+        "Public opt-in flow human test"
+      ],
+      "id": "tracker-csdogtag",
+      "included": true,
+      "kind": "companion",
+      "license": "MIT",
+      "origin": "FrogHouse original, Python stdlib only, no Valve assets",
+      "owner_gate": "Local backend; profiles private until player opts in; no Steam API key, nothing deployed.",
+      "proof": {
+        "automated": "24 unittest tests pass Dec 21",
+        "compiled": false,
+        "human": false
+      },
+      "required": false,
+      "source_path": "tracker/csdogtag",
+      "status": "automated-verified-local",
+      "version": "0.1.0"
+    },
+    {
+      "destination": "Release zip root (Install-CSTL.ps1 / Uninstall-CSTL.ps1)",
+      "gates": [
+        "Gate 5 clean-machine install plus uninstall, cstrike hashes unchanged"
+      ],
+      "id": "installer",
+      "included": true,
+      "kind": "installer",
+      "license": "GPL-2.0-or-later plus brand carve-out",
+      "origin": "FrogHouse original PowerShell drafts",
+      "owner_gate": "Verifies player owns CS 1.6, backs up existing cstl with date stamp, verifies MANIFEST.sha256, never writes inside cstrike or valve; uninstall refuses folders without a CSTL liblist.gam.",
+      "proof": {
+        "automated": "offline review only",
+        "compiled": false,
+        "human": false
+      },
+      "required": true,
+      "source_path": "mod-shell/installer",
+      "status": "draft-not-human-tested",
+      "version": "0.1.0"
+    },
+    {
+      "destination": "CS2 game/csgo/cfg/ (GSI cfg, player copies or installer step with consent); drill cfgs under Half-Life/cstl/cfg/drills/",
+      "gates": [
+        "Real CS2 session confirms GSI cfg loads"
+      ],
+      "id": "cfgs",
+      "included": true,
+      "kind": "config",
+      "license": "MIT (bridge cfgs) / GPL bundle (mod cfgs)",
+      "origin": "FrogHouse original",
+      "proof": {
+        "automated": "drill cfg generated and injection-tested Dec 21",
+        "compiled": false,
+        "human": false
+      },
+      "required": true,
+      "source_path": "bridge/run-it-back/gamestate_integration_cstl.cfg",
+      "status": "offline-draft",
+      "version": "0.1.0"
+    }
+  ],
+  "install_steps": [
+    "1. Verify Counter-Strike 1.6 is installed; stop with a plain message if missing. Never bundle Valve files.",
+    "2. Back up any existing Half-Life/cstl folder with a date stamp.",
+    "3. Copy mod-shell to Half-Life/cstl/ beside cstrike; copy included AMXX plugins (.amxx plus .sma source) and configs into cstl/addons/amxmodx/.",
+    "4. Verify every copied file against MANIFEST.sha256; abort and restore backup on mismatch.",
+    "5. Optional companion: copy bridge and tracker outside the game folder; copy gamestate_integration_cstl.cfg into CS2 cfg only with player consent; bridge listens on 127.0.0.1 only.",
+    "6. Create desktop shortcut to hl.exe -game cstl. First launch checklist: menu loads, listen server starts, plugins load, bot chatter off."
+  ],
+  "publishing": {
+    "approval": "Elisha approves exact public text, screenshots and submission before anything goes out.",
+    "routes": [
+      "AlliedModders AMXX plugin release",
+      "GameBanana CS 1.6 mods/tools",
+      "ModDB free mod requiring CS 1.6"
+    ],
+    "status": "packets only, nothing submitted",
+    "steam": "No Steam Direct fee, no store page, until Valve answers the support ticket in writing. Capsule art original FrogHouse art only; homage art stays in-mod with Valve credit."
+  },
+  "schema": "cstl.one_install.manifest/1",
+  "stats_open": "All stats cracked open: hooks JSONL, session JSONL, scenario JSON, inference findings with evidence, and tracker export are plain files the player owns. No account wall for local use; public profile is opt-in only.",
+  "uninstall_steps": [
+    "1. Confirm target folder is Half-Life/cstl and contains a CSTL liblist.gam; refuse otherwise.",
+    "2. Remove Half-Life/cstl and the desktop shortcut. Optionally restore the newest cstl-backup-* folder.",
+    "3. Remove companion folder and the CS2 GSI cfg only if the player asks; tracker data export offered first (all stats cracked open).",
+    "4. cstrike and valve folders are never touched by install or uninstall."
+  ]
+}

@@ -1,0 +1,8 @@
+path,category,author,origin,license_or_permission,source_included,valve_content,notes
+cstl/liblist.gam,config,FrogHouse Records,Written from scratch for CSTL,FrogHouse brand carve-out,,none,fallback_dir cstrike; cldll 0; secure 0
+cstl/README.txt,doc,FrogHouse Records,Written from scratch (02-README-player.md),FrogHouse brand carve-out,,none,Placeholders replaced with Gate 1 facts before release
+cstl/LICENSE.txt,doc,FrogHouse Records,Draft from 03-LICENSE-draft.md,GPL-2.0-or-later plus linking exception plus brand carve-out,,none,Finalize wording and add full GPL text file before release
+cstl/CREDITS.txt,doc,FrogHouse Records,Written from scratch,FrogHouse brand carve-out,,none,Fill AMXX/Metamod versions at packaging
+cstl/resource/GameMenu.res,config,FrogHouse Records,Written from scratch; Dec 20 verified menu set,FrogHouse brand carve-out,,none,No OpenURL; placeholder commands wired at Gate 1
+cstl/addons/metamod/plugins.ini,config,FrogHouse Records,Written from scratch,FrogHouse brand carve-out,,none,Points at AMXX dll inside mod
+cstl/addons/amxmodx/configs/plugins-cstl.ini,config,FrogHouse Records,Written from scratch,FrogHouse brand carve-out,,none,Plugin list filled after human solo test

@@ -1,0 +1,11 @@
+path,category,author,origin,license_or_permission,source_included,valve_content,notes
+cstl/liblist.gam,config,FrogHouse Records,Written from scratch for CSTL,FrogHouse brand carve-out,,none,fallback_dir cstrike; player supplies CS 1.6
+cstl/README.txt,doc,FrogHouse Records,Written from scratch,FrogHouse brand carve-out,,none,Contains Valve credit and not-affiliated notice
+cstl/LICENSE.txt,doc,FrogHouse Records,Draft 03-LICENSE-draft.md,GPL-2.0-or-later plus linking exception plus brand carve-out,,none,Include full GPL text file in release zip
+cstl/CREDITS.txt,doc,FrogHouse Records,Written from scratch,FrogHouse brand carve-out,,none,AMXX Metamod and Valve credit lines
+cstl/cstl.ico,art-original,FrogHouse Records,Colorborder icon trio from cstl-brand packet,FrogHouse brand carve-out,,none,Variant name and date recorded here before release
+cstl/resource/GameMenu.res,config,FrogHouse Records,Written from scratch; stock file used as format reference only,FrogHouse brand carve-out,,none,No OpenURL entry; Route A dead Dec 20
+cstl/resource/background/EXAMPLE-homage-menu.tga,art-homage,FrogHouse Records,Homage menu art from brand packet candidate,FrogHouse brand carve-out; homage visual only,,homage-visual-only,In-mod only; never capsule or merch; replace on Valve objection
+cstl/addons/metamod/dlls/metamod.dll,third-party-binary,Metamod team,Unmodified upstream build; version pinned at packaging,GPL; license text in package,Source link and version in notes,none,Record version hash and download date before release
+cstl/addons/amxmodx/dlls/amxmodx_mm.dll,third-party-binary,AMX Mod X team,Unmodified upstream build; version pinned at packaging,GPL; license text in package,Source link and version in notes,none,Record version hash and download date before release
+cstl/addons/amxmodx/plugins/EXAMPLE_cstl_drills.amxx,code,FrogHouse Records,Compiled from EXAMPLE_cstl_drills.sma in this package,GPL-2.0-or-later,cstl/addons/amxmodx/scripting/EXAMPLE_cstl_drills.sma,none,Example row; replace with real plugin rows
